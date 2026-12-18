@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "name": "Игровой ПК",
+  "budget": 1200000,
+  "components": {
+    "case": "case-nzxt-h5-flow-2024",
+    "motherboard": "mb-asus-tuf-b850-plus-wifi",
+    "cpu": "cpu-amd-ryzen-7-9800x3d",
+    "cooler": "cooler-thermalright-pa120-se",
+    "ram": { "id": "ram-kingston-fury-beast-ddr5-2x16-6000", "kits": 1 },
+    "gpu": "gpu-asus-tuf-rtx-5070-ti-16g",
+    "storage": ["ssd-samsung-990-evo-plus-2tb"],
+    "psu": "psu-corsair-rm850e"
+  }
+}

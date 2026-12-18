@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "name": "Демо: несовместимая сборка",
+  "budget": 500000,
+  "components": {
+    "case": "case-fractal-terra",
+    "motherboard": "mb-msi-mag-b650-tomahawk-wifi",
+    "cpu": "cpu-intel-core-i5-14400f",
+    "cooler": "cooler-noctua-nh-d15-g2",
+    "ram": { "id": "ram-kingston-fury-beast-ddr4-2x16-3600", "kits": 1 },
+    "gpu": "gpu-gigabyte-rtx-5080-gaming-oc-16g",
+    "storage": ["hdd-wd-red-plus-4tb"],
+    "psu": "psu-aerocool-vx-plus-500"
+  }
+}

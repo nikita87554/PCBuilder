@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "name": "Офисный ПК",
+  "budget": 300000,
+  "components": {
+    "case": "case-cooler-master-q300l",
+    "motherboard": "mb-asrock-b650m-pro-rs",
+    "cpu": "cpu-amd-ryzen-5-7600",
+    "ram": { "id": "ram-adata-xpg-lancer-ddr5-1x16-5600", "kits": 1 },
+    "storage": ["ssd-kingston-nv3-1tb"],
+    "psu": "psu-deepcool-pk550d"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "name": "Рабочая станция",
+  "budget": 2300000,
+  "components": {
+    "case": "case-lian-li-o11-dynamic-evo",
+    "motherboard": "mb-gigabyte-x870e-aorus-elite",
+    "cpu": "cpu-amd-ryzen-9-9950x",
+    "cooler": "cooler-arctic-liquid-freezer-iii-360",
+    "ram": { "id": "ram-corsair-vengeance-ddr5-2x32-6400", "kits": 2 },
+    "gpu": "gpu-gigabyte-rtx-5080-gaming-oc-16g",
+    "storage": ["ssd-crucial-t705-2tb", "ssd-samsung-990-pro-4tb", "hdd-wd-red-plus-4tb"],
+    "psu": "psu-corsair-hx1200i"
+  }
+}

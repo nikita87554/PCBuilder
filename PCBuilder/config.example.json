@@ -1,0 +1,12 @@
+{
+  "_comment": "Скопируйте этот файл в config.json рядом с PCBuilder.exe и впишите свой ключ (или задайте его в окне Сервис → Настройки). config.json не попадает в Git. model: пусто — claude-haiku-5-5 (самая недорогая); effort: low | medium | high.",
+  "anthropicApiKey": "",
+  "model": "",
+  "maxTokens": 8000,
+  "effort": "medium",
+  "historyMessages": 10,
+  "stream": true,
+  "connectTimeoutSeconds": 10,
+  "requestTimeoutSeconds": 90,
+  "proxy": ""
+}
